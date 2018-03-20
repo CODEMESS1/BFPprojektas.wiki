@@ -1,8 +1,9 @@
 
 ![](https://raw.githubusercontent.com/CODEMESS1/BFPprojektas/a1111cfda8cd6f3be7f64f99e09e4585218a3e3a/logo.png)
-KAUNO TECHNOLOGIJOS UNIVERSITETAS
+
+# CodeMess. SPORTO VARŽYBŲ VYKDYMO PROGRAMA. Programavimo inžinerija (P175B314)
 INFORMATIKOS FAKULTETAS
- Programavimo inžinerija (P175B314)
+ 
 SPORTO VARŽYBŲ VYKDYMO PROGRAMA
 Ataskaita laboratorinio darbo nr. 0
 Darbą atliko: 
