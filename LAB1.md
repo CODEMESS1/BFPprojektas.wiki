@@ -83,7 +83,7 @@ Projekto atliekamas puslapio pagrindu ASP.NET naudojant VS 2017 programavimo apl
 ### 5. Backlog iškarpa
  
 
-
+![](https://github.com/CODEMESS1/BFPprojektas/blob/master/WebSite/Images/backlog.PNG?raw=true)
    
  
 
