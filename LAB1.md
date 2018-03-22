@@ -1,6 +1,5 @@
 # Ataskaita laboratorinio darbo nr. 1
 ****
-Darbą atliko:
 
 **IF-6/2 grupė**
 
