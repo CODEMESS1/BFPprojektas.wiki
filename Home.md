@@ -3,7 +3,8 @@
 
 # CodeMess. SPORTO VARŽYBŲ VYKDYMO PROGRAMA. Programavimo inžinerija (P175B314)
 ### Ataskaitos:
-[* Ataskaita laboratorinio darbo nr. 1](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB0)
+[* Ataskaita laboratorinio darbo nr. 0](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB0)
+
 [* Ataskaita laboratorinio darbo nr. 1](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB1)
 
 
