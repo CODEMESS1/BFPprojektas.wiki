@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/CODEMESS1/BFPprojektas/a1111cfda8cd6f3be7f64f99e09e4585218a3e3a/logo.png)
+![](https://github.com/CODEMESS1/BFPprojektas/blob/master/wikipic/ktu_logo.png)
 
 # CodeMess. SPORTO VARŽYBŲ VYKDYMO PROGRAMA. Programavimo inžinerija (P175B314)
 ### Ataskaitos:
