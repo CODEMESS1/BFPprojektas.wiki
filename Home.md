@@ -7,7 +7,7 @@
 
 [* Ataskaita laboratorinio darbo nr. 1](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB1)
 
-[* Ataskaita laboratorinio darbo nr. 1](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB2)
+[* Ataskaita laboratorinio darbo nr. 2](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB2)
 
 ***
 ### KOMANDA:
