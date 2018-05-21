@@ -9,6 +9,8 @@
 
 [* Ataskaita laboratorinio darbo nr. 2](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB2)
 
+[* Ataskaita laboratorinio darbo nr. 3](https://github.com/CODEMESS1/BFPprojektas/wiki/LAB3)
+
 ***
 ### KOMANDA:
 _IF-6/2 grupė_
